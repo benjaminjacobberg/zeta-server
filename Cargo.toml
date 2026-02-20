@@ -9,7 +9,7 @@ actix-web = "4"
 actix-rt = "2"
 
 # Ollama client
-ollama-rs = "0.3.3"
+ollama-rs = "0.3.4"
 
 # Serialization
 serde = { version = "1", features = ["derive"] }
